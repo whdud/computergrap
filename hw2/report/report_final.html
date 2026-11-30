@@ -50,5 +50,8 @@ img{max-width:100%}pre{font-size:10pt;background:#f4f4f4;padding:6px 10px;margin
 <div class="keep"><h2>실행 결과</h2>
 <table style="width:100%"><tr><td><img src="cap/c0.png"><div style="text-align:center;font-size:9.5pt">0초</div></td><td><img src="cap/c1.png"><div style="text-align:center;font-size:9.5pt">1초</div></td></tr><tr><td><img src="cap/c2.png"><div style="text-align:center;font-size:9.5pt">2초</div></td><td><img src="cap/c3.png"><div style="text-align:center;font-size:9.5pt">3초</div></td></tr></table></div>
 <h2>결과 및 토의</h2>
-<p style="color:#777">(직접 작성) 구가 정말 아래로 갈수록 빨라 보이는지, 구르는 회전이 이동과 맞는지, 마찰·공기 저항을 무시한 가정의 한계, 카메라 위치를 바꾸면 어떻게 보이는지 등을 본인 말로 쓰세요.</p>
+<p>구는 경사면 위쪽에서 출발해 왼쪽 아래로 내려오고, 아래 끝(로컬 x = -4)에서 멈추었다. 캡처에서 0초에서 1초 사이에는 0.9만큼, 2초에서 3초 사이에는 4.4만큼 움직였다. 이동 거리가 시간의 제곱에 비례하기 때문에 같은 1초 동안 가는 거리가 점점 커져서 아래로 갈수록 빨라지는 것처럼 보인다.</p>
+<p>구의 회전각을 이동 거리를 반지름으로 나눈 값으로 정했다. 구가 미끄러지지 않고 구르는 경우에 해당하며, 구 표면에 겹쳐 그린 wire sphere의 선이 움직임에 맞게 돌아가는 것을 볼 수 있다. 다만 정지 화면 캡처에서는 이 회전이 잘 보이지 않는다.</p>
+<p>가속도를 1.8로 일정하게 두었고 마찰과 공기 저항은 고려하지 않았다. 실제로는 가속도가 경사각에 따라 달라지고(g sin θ) 구의 회전 관성도 영향을 주지만 이 과제에서는 단순한 식으로 표현했다.</p>
+<p>카메라를 경사면 위쪽과 옆쪽에 두고 원근 투영을 사용했더니 경사면이 입체적으로 보이고 공이 내려가는 방향을 쉽게 알아볼 수 있었다. 카메라를 정면이나 바로 위로 옮기면 경사면의 기울기가 잘 보이지 않을 것이다.</p>
 </body></html>
