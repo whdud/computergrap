@@ -1,5 +1,6 @@
 #include <GL/glut.h>
 #include <cmath>
+#include <cstdlib>
 #include <algorithm>
 
 const float PI = 3.14159265f;
