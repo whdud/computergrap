@@ -1,0 +1,261 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="108.9pt" height="59.424pt" viewBox="0 0 108.9 59.424" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-03T10:56:14.943175</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 59.424 
+L 108.9 59.424 
+L 108.9 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="line2d_1">
+    <path d="M 4.974 54.45 
+L 103.926 54.45 
+" clip-path="url(#pc1e7b185e6)" style="fill: none; stroke: #000000; stroke-linecap: square"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 43.091943 40.913995 
+L 43.596861 40.505887 
+L 44.116431 40.116604 
+L 44.649951 39.746669 
+L 45.1967 39.396584 
+L 45.75594 39.06682 
+L 46.326917 38.757823 
+L 46.90886 38.470009 
+L 47.500984 38.203768 
+L 48.102488 37.959458 
+L 48.71256 37.737409 
+L 49.330378 37.537922 
+L 49.955108 37.361266 
+L 50.585905 37.207678 
+L 51.221919 37.077367 
+L 51.86229 36.970508 
+L 52.506155 36.887245 
+L 53.152643 36.827691 
+L 53.800884 36.791927 
+L 54.45 36.78 
+" clip-path="url(#pc1e7b185e6)" style="fill: none; stroke: #000000; stroke-width: 0.5; stroke-linecap: square"/>
+   </g>
+   <g id="patch_2">
+    <path d="M 54.45 52.449183 
+Q 54.45 33.244426 54.45 14.934097 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 53.15 17.534097 
+L 54.45 14.934097 
+L 55.75 17.534097 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <!-- N -->
+    <g transform="translate(55.8636 11.3352) scale(0.065 -0.065)">
+     <defs>
+      <path id="WenQuanYiZenHei-4f" d="M 3756 0 
+L 3219 0 
+L 988 3825 
+L 988 0 
+L 525 0 
+L 525 4388 
+L 1219 4388 
+L 3294 813 
+L 3294 4388 
+L 3756 4388 
+L 3756 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-4f"/>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.1639 52.917285 
+Q 40.81932 38.205588 29.049667 24.179062 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 29.725057 27.006401 
+L 29.049667 24.179062 
+L 31.716773 25.335154 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_2">
+    <!-- L -->
+    <g transform="translate(20.122663 21.963587) scale(0.065 -0.065)">
+     <defs>
+      <path id="WenQuanYiZenHei-4d" d="M 3131 0 
+L 538 0 
+L 538 4388 
+L 1088 4388 
+L 1088 488 
+L 3131 488 
+L 3131 0 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-4d"/>
+    </g>
+   </g>
+   <g id="patch_4">
+    <path d="M 55.7361 52.917285 
+Q 68.08068 38.205588 79.850333 24.179062 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 77.183227 25.335154 
+L 79.850333 24.179062 
+L 79.174943 27.006401 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_3">
+    <!-- R -->
+    <g transform="translate(82.769537 21.963587) scale(0.065 -0.065)">
+     <defs>
+      <path id="WenQuanYiZenHei-53" d="M 3675 0 
+L 3100 0 
+L 2288 1900 
+L 1069 1900 
+L 1069 0 
+L 519 0 
+L 519 4388 
+L 2163 4388 
+Q 3006 4388 3400 3900 
+Q 3581 3663 3625 3325 
+Q 3631 3250 3631 3163 
+Q 3631 2594 3219 2244 
+Q 3038 2100 2813 2038 
+L 3675 0 
+z
+M 3081 3169 
+Q 3081 3825 2356 3906 
+Q 2263 3919 2163 3919 
+L 1069 3919 
+L 1069 2350 
+L 2100 2350 
+Q 2906 2350 3044 2919 
+Q 3081 3031 3081 3169 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-53"/>
+    </g>
+   </g>
+   <g id="patch_5">
+    <path d="M 56.180143 53.451101 
+Q 71.280612 44.732841 85.606485 36.461795 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+    <path d="M 82.704819 36.635962 
+L 85.606485 36.461795 
+L 84.004819 38.887628 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linecap: round"/>
+   </g>
+   <g id="text_4">
+    <!-- V -->
+    <g transform="translate(89.176072 35.013) scale(0.065 -0.065)">
+     <defs>
+      <path id="WenQuanYiZenHei-57" d="M 3556 4388 
+L 2075 0 
+L 1550 0 
+L 63 4388 
+L 638 4388 
+L 1863 769 
+L 3081 4388 
+L 3556 4388 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-57"/>
+    </g>
+   </g>
+   <g id="text_5">
+    <!-- θ -->
+    <g transform="translate(41.0208 33.9528) scale(0.06 -0.06)">
+     <defs>
+      <path id="WenQuanYiZenHei-1a1" d="M 3644 2419 
+Q 3644 1081 3056 425 
+Q 2625 -69 1906 -69 
+Q 844 -69 456 1025 
+Q 275 1531 275 2181 
+Q 275 3469 813 4144 
+Q 1244 4681 1963 4681 
+Q 3119 4681 3488 3506 
+Q 3644 3031 3644 2419 
+z
+M 3025 2600 
+Q 2975 3731 2538 4075 
+Q 2306 4256 1963 4256 
+Q 1081 4256 919 2931 
+Q 900 2781 888 2600 
+L 3025 2600 
+z
+M 3025 2150 
+L 881 2150 
+Q 913 369 1950 369 
+Q 2975 369 3025 2150 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-1a1"/>
+    </g>
+   </g>
+   <g id="text_6">
+    <!-- φ -->
+    <g transform="translate(70.353 33.9528) scale(0.06 -0.06)">
+     <defs>
+      <path id="WenQuanYiZenHei-1af" d="M 4413 1663 
+Q 4413 563 3425 181 
+Q 3088 44 2650 13 
+L 2650 -1213 
+L 2113 -1213 
+L 2113 0 
+Q 1069 50 613 681 
+Q 350 1044 350 1575 
+Q 350 2638 1219 3056 
+Q 1475 3188 1788 3244 
+L 1875 2875 
+Q 1031 2700 956 1788 
+Q 950 1700 950 1613 
+Q 950 469 2113 394 
+L 2113 2406 
+Q 2113 2919 2225 3075 
+Q 2363 3269 2756 3269 
+Q 3569 3269 4044 2719 
+Q 4413 2294 4413 1663 
+z
+M 3806 1656 
+Q 3806 2275 3475 2625 
+Q 3238 2881 2881 2881 
+Q 2669 2881 2650 2644 
+Q 2650 2619 2650 2450 
+L 2650 406 
+Q 3669 506 3788 1375 
+Q 3806 1506 3806 1656 
+z
+" transform="scale(0.015625)"/>
+     </defs>
+     <use xlink:href="#WenQuanYiZenHei-1af"/>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc1e7b185e6">
+   <rect x="1.44" y="1.44" width="106.02" height="56.544"/>
+  </clipPath>
+ </defs>
+</svg>
