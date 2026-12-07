@@ -3,16 +3,16 @@
 html,body{margin:0;padding:0}
 body{font-family:"WenQuanYi Zen Hei","Noto Sans CJK KR",sans-serif;font-size:FS;line-height:1.16;color:#000}
 .wrap{column-count:4;column-gap:2.4mm;column-rule:0.4px solid #888;column-fill:auto;height:289mm}
-h2{font-size:calc(FS + 1pt);margin:3px 0 1.5px;padding:1px 3px;background:#1f1f1f;color:#fff;break-after:avoid;letter-spacing:.2px}
-h3{font-size:calc(FS + .3pt);margin:2px 0 .5px;border-bottom:.6px solid #000;break-after:avoid}
+h2{font-size:calc(FS + 1pt);margin:3px 0 1.5px;padding:1px 3px;background:#1f1f1f;color:#fff;break-after:avoid;letter-spacing:0.2px}
+h3{font-size:calc(FS + 0.3pt);margin:2px 0 0.5px;border-bottom:0.6px solid #000;break-after:avoid}
 p{margin:1px 0;overflow-wrap:anywhere}
 ol,ul{margin:1px 0;padding-left:11px}li{margin:0}
 b{font-weight:bold}
 .ex{background:#ececec;border-left:2px solid #000;padding:1px 2px;margin:1.5px 0;overflow-wrap:anywhere}
-.k{border:.6px solid #000;padding:1px 2px;margin:1.5px 0;overflow-wrap:anywhere}
+.k{border:0.6px solid #000;padding:1px 2px;margin:1.5px 0;overflow-wrap:anywhere}
 img{display:block;margin:1px auto;max-width:100%}
-table{border-collapse:collapse;margin:1px 0;width:100%;font-size:calc(FS - .3pt)}
-td,th{border:.5px solid #555;padding:0 1.5px;text-align:center}
+table{border-collapse:collapse;margin:1px 0;width:100%;font-size:calc(FS - 0.3pt)}
+td,th{border:0.5px solid #555;padding:0 1.5px;text-align:center}
 th{background:#ddd}
 .f{font-weight:bold;text-decoration:underline}
 </style></head><body><div class="wrap">
@@ -24,7 +24,7 @@ th{background:#ddd}
 <h3>DDA</h3>
 <ol><li>m=dy/dx (&lt;1), y=y1</li><li>x=x1..x2: 칠함 (x,round(y)), y+=m</li><li>m&gt;1이면 y를 1씩, x+=1/m</li></ol>
 <p>단점: ①round ②0.33 근사 오차누적 ③float 느림</p>
-<div class="ex"><b>Q</b> (0,0)~(6,2)를 DDA로 칠한 픽셀은?<br><b>A</b> m=⅓, y=0,.33,.66,1,1.33,1.66,2 → (0,0)(1,0)(2,1)(3,1)(4,1)(5,2)(6,2) <b>7개</b></div>
+<div class="ex"><b>Q</b> (0,0)~(6,2)를 DDA로 칠한 픽셀은?<br><b>A</b> m=⅓, y=0,0.33,0.66,1,1.33,1.66,2 → (0,0)(1,0)(2,1)(3,1)(4,1)(5,2)(6,2) <b>7개</b></div>
 <h3>음함수 f (선분의 위/아래)</h3>
 <p>f=dy(x-x1)-dx(y-y1) → <b>f&lt;0 위쪽, f&gt;0 아래쪽, 0 선위</b></p>
 <div class="ex"><b>Q</b> 끝점 (1,1),(6,2)의 f(x,y)를 구하고 점 (3,10)이 선분의 위/아래인지?<br><b>A</b> dx=5,dy=1, f=(x-1)-5(y-1)=x-5y+4, f(3,10)=3-50+4=-43&lt;0 → <b>위쪽</b></div>
@@ -32,7 +32,7 @@ th{background:#ddd}
 <img src="figs/mid.svg">
 <ol><li>D=2dy-dx, incE=2dy, incNE=2dy-2dx</li><li><b>D≤0</b>: 동쪽 x+1, D+=incE / <b>D&gt;0</b>: 동북 (x+1,y+1), D+=incNE</li><li>x=x2까지 반복</li></ol>
 <p>중점법: M(x+1,y+½)의 f&lt;0→E, f&gt;0→NE. 장점 정수만, round 없음, 곱셈&gt;나눗셈</p>
-<div class="ex"><b>Q</b> (0,0)~(6,2)를 Bresenham으로 칠하라(f=2x-6y).<br><b>A</b> dx6 dy2 D=-2 incE4 incNE-8<table><tr><th>D</th><th>-2</th><th>2</th><th>-6</th><th>-2</th><th>2</th><th>-6</th></tr><tr><th>선택</th><td>E</td><td>NE</td><td>E</td><td>E</td><td>NE</td><td>E</td></tr><tr><th>픽셀</th><td>1,0</td><td>2,1</td><td>3,1</td><td>4,1</td><td>5,2</td><td>6,2</td></tr></table>중점법: M(1,½)=-1&lt;0→E (1,0), M(2,½)=1&gt;0→NE (2,1). 칠한 7개: (0,0)(1,0)(2,1)(3,1)(4,1)(5,2)(6,2)</div>
+<div class="ex"><b>Q</b> (0,0)~(6,2)를 Bresenham으로 칠하라(f=2x-6y).<br><b>A</b> dx=6, dy=2, D=2·2-6=-2, incE=2·2=4, incNE=4-12=-8<table><tr><th>D</th><th>-2</th><th>2</th><th>-6</th><th>-2</th><th>2</th><th>-6</th></tr><tr><th>선택</th><td>E</td><td>NE</td><td>E</td><td>E</td><td>NE</td><td>E</td></tr><tr><th>픽셀</th><td>1,0</td><td>2,1</td><td>3,1</td><td>4,1</td><td>5,2</td><td>6,2</td></tr></table>D 갱신: -2+4=2, 2+(-8)=-6, -6+4=-2, -2+4=2, 2+(-8)=-6. 중점법: M(1,½)=2-3=-1&lt;0→E (1,0), M(2,½)=4-3=1&gt;0→NE (2,1). 칠한 7개: (0,0)(1,0)(2,1)(3,1)(4,1)(5,2)(6,2)</div>
 
 <h2>② Cohen-Sutherland</h2>
 <img src="figs/outcode.svg">
@@ -54,14 +54,14 @@ th{background:#ddd}
 <h3>AEL 노드 (x_int, 1/m, y_high)</h3>
 <ol><li>y_high 도달 edge <b>제거</b></li><li>y_low=이 줄 edge <b>추가</b> (x=아래 끝 x)</li><li>남은 edge <b>x+=1/m</b></li><li>x 정렬 → 짝지어 칠함</li></ol>
 <p>1/m=(x_high-x_low)/(y_high-y_low), 오른쪽 기울면 +. 소수 곤란 시 분수(1/3, 20/3)</p>
-<div class="ex"><b>Q</b> y=50의 AEL이 (45,-.5,80)(56.66,.666,70)(70,0,70)(100,.333,80). 칠하는 구간과 y=51의 x_int? <b>A</b> 짝: (45,56.66)(70,100) → <b>45~56, 70~99</b> / y=51: 45-.5=44.5, 56.66+.666=57.33, 70, 100.33</div>
+<div class="ex"><b>Q</b> y=50의 AEL이 (45,-0.5,80)(56.66,0.666,70)(70,0,70)(100,0.333,80). 칠하는 구간과 y=51의 x_int? <b>A</b> 짝: (45, 56.66)(70, 100) → <b>45~56, 70~99</b> (왼쪽 포함·오른쪽 제외)<br>y=51: x_int+1/m → 45+(-0.5)=44.5, 56.66+0.666=57.33, 70+0=70, 100+0.333=100.33 → 구간 (44.5, 57.33)(70, 100.33) → 45~57, 70~100</div>
 <div class="ex"><b>Q</b>(HW2) 정점 A(1,7)B(11,10)C(13,10)D(16,5)E(13,0)F(12,7)G(8,1)H(6,7)I(2,2), scanline 0·4·5의 AEL과 4→5 변화? <b>A</b><table><tr><th>y</th><th>AEL (x,1/m,y_high) 정렬순</th></tr><tr><td>0</td><td>EF(13,-1/7,7) DE(13,3/5,5) 구간없음</td></tr><tr><td>4</td><td>IA(1.6,-1/5,7) HI(3.6,4/5,7) GH(7,-1/3,7) FG(10,2/3,7) EF(87/7,-1/7,7) DE(15.4,3/5,5) → 2~3,7~9,13~15</td></tr><tr><td>5</td><td>IA1.4 HI4.4 GH20/3 FG32/3 EF86/7 <b>DE삭제, CD(16,-3/5,10)추가</b> → 2~4,7~10,13~15</td></tr></table></div>
 <p><b>안티앨리어싱</b>: 계단=연속→유한해상도. ①area averaging(면적비 혼합 예 ¾R+¼W, 복잡) ②point sampling(중앙 한 점, AA 아님) ③SSAA(고해상도 샘플 평균, 2×2=4샘플, 비용↑). GL_BLEND, glHint</p>
 
 <h2>⑤ 텍스처</h2>
 <img src="figs/tex.svg">
 <p>texel, 텍스처 공간 (0,0)~(1,1), 축 s,t. glTexCoord2f(s,t)→glVertex3f, 내부 보간.</p>
-<div class="ex"><b>Q</b> 월드 (-10~10) 사각형, 꼭짓점 (-10,-10)→(0,0),(10,-10)→(1,0),(10,10)→(1,1). (0,0,0)의 텍스처 좌표? <b>A</b> 비율 대응 (정중앙↔정중앙) <b>(.5,.5)</b><br><b>Q</b> 모든 1.0을 0.5로 바꾸면? <b>A</b> s,t 0~0.5만 = 텍스처 왼쪽아래 1/4이 확대<br><b>Q</b> 이등변 월드 삼각형에 직각 텍스처 삼각형(0,0)(1,0)(1,1)을 붙이면? <b>A</b> 닮음 아님 → skew, 텍스처 마지막 좌표를 (0.5,1)로 바꾸면 해결<br><b>Q</b> 텍스처 좌표 (-1,0)(2,0)(2,2)(-1,2)(REPEAT) 몇 장? <b>A</b> (2-(-1))×(2-0)=3×2=<b>6장</b> (CLAMP=가장자리 늘림)</div>
+<div class="ex"><b>Q</b> 월드 (-10~10) 사각형, 꼭짓점 (-10,-10)→(0,0),(10,-10)→(1,0),(10,10)→(1,1). (0,0,0)의 텍스처 좌표? <b>A</b> 비율 대응 (정중앙↔정중앙) <b>(0.5,0.5)</b><br><b>Q</b> 모든 1.0을 0.5로 바꾸면? <b>A</b> s,t 0~0.5만 = 텍스처 왼쪽아래 1/4이 확대<br><b>Q</b> 이등변 월드 삼각형에 직각 텍스처 삼각형(0,0)(1,0)(1,1)을 붙이면? <b>A</b> 닮음 아님 → skew, 텍스처 마지막 좌표를 (0.5,1)로 바꾸면 해결<br><b>Q</b> 텍스처 좌표 (-1,0)(2,0)(2,2)(-1,2)(REPEAT) 몇 장? <b>A</b> (2-(-1))×(2-0)=3×2=<b>6장</b> (CLAMP=가장자리 늘림)</div>
 <h3>필터링 (픽셀 중심→텍스처 점 t)</h3>
 <p><b>NEAREST</b> 가장 가까운 텍셀 1개(빠름,품질↓) / <b>LINEAR</b> 주변 4텍셀 양방향 선형보간(앨리어싱↓, 표준). <b>minification</b> 여러 텍셀→한 픽셀(멀리) / <b>magnification</b> 텍셀 하나→여러 픽셀. glTexParameterf(..MAG_FILTER/MIN_FILTER..)</p>
 <h3>mipmap: 2×2 평균, 1×1까지, LOD, 메모리+33%</h3>
@@ -72,7 +72,7 @@ th{background:#ddd}
 <ol><li>(s,t)→(u,v): <b>매개변수=범위길이×s</b> (a~b면 a+(b-a)s)</li><li>식에 대입</li></ol>
 <table><tr><th>원통 u∈[0,2π] v∈[0,1]</th><th>구 u,v∈[0,2π]</th></tr><tr><td>x=r cos u<br>y=r sin u<br>z=v<br>(u=2πs, v=t)</td><td>x=r sin v sin u<br>y=r sin v cos u<br>z=r cos v<br>(u=2πs, v=2πt)</td></tr></table>
 <p>토러스 x=(R+r cosφ)cosθ, y=(R+r cosφ)sinθ, z=r sinφ</p>
-<div class="ex"><b>Q</b> r=2 원통에서 (s,t)=(.25,.5)와 (.5,1)의 점? <b>A</b> u=2π·.25=π/2, v=.5 → (2cos90°,2sin90°,.5)=<b>(0,2,.5)</b>; (.5,1): u=π → <b>(-2,0,1)</b><br><b>Q</b> r=2 구에서 (s,t)=(.25,.25)? <b>A</b> u=v=π/2 → (2·1·1, 2·1·0, 2·0)=<b>(2,0,0)</b></div>
+<div class="ex"><b>Q</b> r=2 원통에서 (s,t)=(0.25,0.5)와 (0.5,1)의 점? <b>A</b> u=2π·0.25=π/2, v=0.5 → (2cos90°,2sin90°,0.5)=<b>(0,2,0.5)</b>; (0.5,1): u=π → <b>(-2,0,1)</b><br><b>Q</b> r=2 구에서 (s,t)=(0.25,0.25)? <b>A</b> u=v=π/2 → (2·1·1, 2·1·0, 2·0)=<b>(2,0,0)</b></div>
 <h3>ruled surface s(u,v)=(1-v)c1(u)+v c2(u), 0≤v≤1</h3>
 <div class="ex"><b>Q</b> c1=(0,0,0), c2=(cos u,3,sin u)의 s(u,v)와 모양? <b>A</b> (1-v)(0,0,0)+v c2 = (v cos u, 3v, v sin u) <b>원뿔</b><br><b>Q</b> c1=(cos u,0,sin u), c2=(cos u,3,sin u)? <b>A</b> x=(1-v)cos u+v cos u=cos u, y=3v, z=sin u → <b>원통</b></div>
 <p><b>2단계 매핑</b>: S-mapping(텍스처→중개면 구/원통) → O-mapping(물체 점에서 법선 레이→중개면 교차점→그 색을 물체에). <b>범프 매핑</b>: 기하 그대로, 법선만 교란. <b>스위핑</b>: 궤적 직선=extruded, 원=surface of revolution</p>
@@ -80,9 +80,9 @@ th{background:#ddd}
 <h2>⑦ Bezier</h2>
 <img src="figs/bez.svg">
 <table><tr><th>1차</th><td>(1-u)P0+uP1</td></tr><tr><th>2차</th><td>(1-u)²P0+2u(1-u)P1+u²P2</td></tr><tr><th>3차</th><td>(1-u)³P0+3(1-u)²uP1+3(1-u)u²P2+u³P3</td></tr></table>
-<p>일반 ΣC(n,i)(1-u)^(n-i)u^i P_i, 가중치(Bernstein)≥0, 합=1. u=.5 가중치: 2차 ¼,½,¼ / 3차 ⅛,⅜,⅜,⅛</p>
+<p>일반 ΣC(n,i)(1-u)^(n-i)u^i P_i, 가중치(Bernstein)≥0, 합=1. u=0.5 가중치: 2차 ¼,½,¼ / 3차 ⅛,⅜,⅜,⅛</p>
 <ul><li><b>식 구하기</b>: x,y 따로 가중치 곱해 전개</li><li><b>점 구하기</b>: 가중치 대입(or 중점 반복)</li><li><b>아핀</b>: 제어점만 변환. glScalef; glTranslatef → <b>translate 먼저</b></li></ul>
-<div class="ex"><b>Q</b> 제어점 (5,1),(-1,0)의 식과 u=0,.3,1? <b>A</b> x=5(1-u)-u=5-6u, y=1-u → (5,1),(3.2,.7),(-1,0)<br><b>Q</b> (0,-1),(1,2),(5,-1)의 식? <b>A</b> x=2u(1-u)+5u²=2u+3u², y=-(1-u)²+4u(1-u)-u²=-1+6u-6u²; u=.5→(1.75,.5)<br><b>Q</b> 3차 (-2,2),(0,-3),(3,4),(7,0)의 c(.5)? <b>A</b> x=(-2+0+9+7)/8=1.75, y=(2-9+12+0)/8=.625<br><b>Q</b> 3차 제어점 (2,1,1)(3,3,2)(-2,7,-1)(0,0,4)에 glScalef(1,2,2); glTranslatef(2,3,0); 적용? <b>A</b> translate 먼저: (2,1,1)→(4,4,1)→S→(4,8,2); (3,3,2)→(5,12,4); (-2,7,-1)→(0,20,-2); (0,0,4)→(2,6,8) 로 만든 3차 곡선</div>
+<div class="ex"><b>Q</b> 제어점 (5,1),(-1,0)의 식과 u=0,0.3,1? <b>A</b> x=5(1-u)+(-1)u=5-6u, y=(1-u)·1+u·0=1-u → u=0:(5,1), u=0.3:(5-1.8, 1-0.3)=(3.2, 0.7), u=1:(-1,0)<br><b>Q</b> (0,-1),(1,2),(5,-1)의 식? <b>A</b> x=2u(1-u)+5u²=2u+3u², y=-(1-u)²+4u(1-u)-u²=-1+6u-6u²; u=0.5→(1.75,0.5)<br><b>Q</b> 3차 (-2,2),(0,-3),(3,4),(7,0)의 c(0.5)? <b>A</b> x=(-2+0+9+7)/8=1.75, y=(2-9+12+0)/8=0.625<br><b>Q</b> 3차 제어점 (2,1,1)(3,3,2)(-2,7,-1)(0,0,4)에 glScalef(1,2,2); glTranslatef(2,3,0); 적용? <b>A</b> translate 먼저: (2,1,1)→(4,4,1)→S→(4,8,2); (3,3,2)→(5,12,4); (-2,7,-1)→(0,20,-2); (0,0,4)→(2,6,8) 로 만든 3차 곡선</div>
 <p><b>성질</b> n차, 볼록껍질 안, 첫·끝점 보간(중간X), 아핀불변. <b>한계</b> 차수=점수-1(고차 비쌈·오차), <b>국소제어 불가</b>(Bernstein support=[0,1] 전체)</p>
 
 <h2>⑧ B-spline</h2>
@@ -92,8 +92,8 @@ th{background:#ddd}
 <div class="ex"><b>Q</b> a=t²/2[0,1], b=3/4-(t-3/2)²[1,2], c=(3-t)²/2[2,3]인 g(t)는 연속? 1-smooth? <b>A</b> a(1)=b(1)=½, b(2)=c(2)=½ ✓ / a'=t→1, b'=-2t+3→b'(1)=1 ✓, b'(2)=-1, c'=t-3→c'(2)=-1 ✓ → 연속·1-smooth·<b>2차 스플라인</b>(support [0,3])</div>
 <h3>V(t)=ΣP_k·g(t-k) 계산</h3>
 <ol><li>각 k의 가중치 g(t-k) (support 밖 0)</li><li>가중치 합=1 확인</li><li>x,y 각각 가중합</li></ol>
-<p><b>2차</b> 제어점 7개: t∈[2,7], 3개 active, 정수 t는 2개(각 .5) → V(2)=(P0+P1)/2 (제어 다각형 변의 중점). <b>3차</b> g(1)=1/6,g(2)=4/6,g(3)=1/6, 4개 겹침 t∈[3,6]: V(3)=(P0+4P1+P2)/6</p>
-<div class="ex"><b>Q</b> P0(0,0) P1(4,2) P2(6,6)일 때 2차 B-spline V(2), V(3)? <b>A</b> V(2)=(P0+P1)/2=(2,1), V(3)=(P1+P2)/2=(5,4)<br><b>Q</b> 3차 V(3)? <b>A</b> (P0+4P1+P2)/6=((0+16+6)/6,(0+8+6)/6)=<b>(11/3,7/3)</b></div>
+<p><b>2차</b> 제어점 7개: t∈[2,7], 3개 active, 정수 t는 2개(각 0.5) → V(2)=(P0+P1)/2 (제어 다각형 변의 중점). <b>3차</b> g(1)=1/6,g(2)=4/6,g(3)=1/6, 4개 겹침 t∈[3,6]: V(3)=(P0+4P1+P2)/6</p>
+<div class="ex"><b>Q</b> P0(0,0) P1(4,2) P2(6,6)일 때 2차 B-spline V(2), V(3)? <b>A</b> V(2)=(P0+P1)/2=((0+4)/2,(0+2)/2)=(2,1), V(3)=(P1+P2)/2=((4+6)/2,(2+6)/2)=(5,4)<br><b>Q</b> 3차 V(3)? <b>A</b> (P0+4P1+P2)/6=((0+16+6)/6,(0+8+6)/6)=<b>(11/3,7/3)</b></div>
 <p><b>기저함수 조건</b> ①계산쉬움·안정(낮은 차수) ②합=1 ③작은 support(국소제어) ④최소 1-smooth ⑤특정 제어점 보간(선택). B-spline=근사곡선, 국소제어 가능</p>
 
 <h2>⑨ 메시</h2>
@@ -103,24 +103,24 @@ th{background:#ddd}
 <img src="figs/phong.svg">
 <p>local(Phong, OpenGL) vs global(ray tracing). 광원 ambient / point / directional(w=0) / spot</p>
 <div class="k"><b>I=Ia+Id+Is</b> (R,G,B 각각)<br>Ia=ka·La<br><b>Id=kd·Ld·cosθ</b>, cosθ=N·L/(|N||L|) (viewer 무관)<br><b>Is=ks·Ls·cos^nφ</b>, cosφ=R·V/(|R||V|) (n↑ 하이라이트 좁음)<br>감쇠 <b>1/(a+bd+cd²)</b> → Id,Is에만: I=1/(a+bd+cd²)(Id+Is)+Ia</div>
-<div class="ex"><b>Q</b> Ld=(.3,1,1), kd=(.8,1,.8), θ=60°의 Id? <b>A</b> cos60°=.5 → (.5·.3·.8, .5·1·1, .5·1·.8)=<b>(.12,.5,.4)</b><br><b>Q</b> Ls=(1,1,1), ks=(0,1,.6), φ=60°, n=2의 Is? <b>A</b> cos²=.25 → <b>(0,.25,.15)</b><br><b>Q</b> d=2,a=1,b=.5,c=.25, Id=.6 Is=.3 Ia=.1의 I? <b>A</b> 1/(1+1+1)=1/3 → .9/3+.1=<b>.4</b></div>
+<div class="ex"><b>Q</b> Ld=(0.3,1,1), kd=(0.8,1,0.8), θ=60°의 Id? <b>A</b> cos60°=0.5 → (0.5·0.3·0.8, 0.5·1·1, 0.5·1·0.8)=<b>(0.12, 0.5, 0.4)</b><br><b>Q</b> Ls=(1,1,1), ks=(0,1,0.6), φ=60°, n=2의 Is? <b>A</b> cos²60°=0.25 → (1·0·0.25, 1·1·0.25, 1·0.6·0.25)=<b>(0, 0.25, 0.15)</b><br><b>Q</b> d=2,a=1,b=0.5,c=0.25, Id=0.6 Is=0.3 Ia=0.1의 I? <b>A</b> 감쇠=1/(1+0.5·2+0.25·4)=1/3 → I=(1/3)(0.6+0.3)+0.1=0.3+0.1=<b>0.4</b></div>
 <div class="ex"><b>Q</b> 한 꼭짓점의 세 면 법선이 [1,0,0],[0,0,1],[0,-1,0]. 정점 법선? <b>A</b> 합 (1,-1,1), 길이 √3 → <b>(1/√3,-1/√3,1/√3)</b></div>
 <p><b>shading</b> flat(폴리곤당 한 색, 중심점, 마하밴드) GL_FLAT / Gouraud(정점 색 계산→양방향 선형 보간, 부드러움·느림) GL_SMOOTH / Phong(법선 보간→점마다 조명, 최고·느림)</p>
 <p>OpenGL: glEnable(GL_LIGHTING); glLightfv(GL_LIGHT0, GL_AMBIENT/DIFFUSE/SPECULAR/POSITION); glMaterialfv(GL_FRONT, GL_AMBIENT_AND_DIFFUSE/GL_SHININESS). POSITION w≠0 점광원, w=0 방향</p>
 <h3>barycentric</h3>
 <p>선분 x=αP+βQ (α+β=1), 삼각형 V=αP+βQ+γR (합1), 색=α·c1+β·c2+γ·c3</p>
-<div class="ex"><b>Q</b> P(1,4) Q(7,16), x(t)=(1-t)P+tQ의 t=½, ⅓? <b>A</b> t=½→(4,10), t=⅓→⅔P+⅓Q=(3,8); 0≤t&lt;.5 = P~중점<br><b>Q</b> n4=(4/6)n1+(2/6)n3, n5=(4/10)n2+(6/10)n3, n6=½n4+½n5를 n1,n2,n3로? <b>A</b> n1:½·4/6=⅓, n2:½·4/10=⅕, n3:½·2/6+½·6/10=1/6+3/10=7/15 (합 1)</div>
+<div class="ex"><b>Q</b> P(1,4) Q(7,16), x(t)=(1-t)P+tQ의 t=½, ⅓? <b>A</b> t=½→(4,10), t=⅓→⅔P+⅓Q=(3,8); 0≤t&lt;0.5 = P~중점<br><b>Q</b> n4=(4/6)n1+(2/6)n3, n5=(4/10)n2+(6/10)n3, n6=½n4+½n5를 n1,n2,n3로? <b>A</b> n1:½·4/6=⅓, n2:½·4/10=⅕, n3:½·2/6+½·6/10=1/6+3/10=7/15 (합 1)</div>
 
 <h2>⑪ HW1 · HW2</h2>
 <h3>카메라 (HW1-2)</h3>
 <ol><li>z=(E-A)/|E-A|</li><li>x=Up×z (정규화)</li><li>y=z×x</li><li>R 행=x,y,z, T=translate(-E), <b>V=R·T</b> (마지막 열=-(x·E,y·E,z·E))</li></ol>
-<div class="ex"><b>Q</b> E(3,2,4), A(0,2,0), Up(0,1,0)의 카메라 축과 V? <b>A</b> |E-A|=5, z=(.6,0,.8), x=Up×z=(.8,0,-.6), y=z×x=(0,1,0), 마지막 열 -(x·E,y·E,z·E)=(0,-2,-5) → V=[.8 0 -.6 0; 0 1 0 -2; .6 0 .8 -5; 0 0 0 1], V·E=0, V·A=(0,0,-5). glm::mat4 열우선 m[열][행]</div>
+<div class="ex"><b>Q</b> E(3,2,4), A(0,2,0), Up(0,1,0)의 카메라 축과 V? <b>A</b> |E-A|=5, z=(0.6,0,0.8), x=Up×z=(0.8,0,-0.6), y=z×x=(0,1,0), 마지막 열 -(x·E,y·E,z·E)=(0,-2,-5) → V=[0.8 0 -0.6 0; 0 1 0 -2; 0.6 0 0.8 -5; 0 0 0 1], V·E=0, V·A=(0,0,-5). glm::mat4 열우선 m[열][행]</div>
 <h3>gluLookAt → modeling (HW1-4) · 코드 순서는 적용 순서의 반대</h3>
 <p>y회전 [cosθ 0 sinθ; 0 1 0; -sinθ 0 cosθ], z회전 [cosθ -sinθ; sinθ cosθ] 와 R 비교해 θ</p>
 <div class="ex"><b>Q</b> gluLookAt(0,0,0, -15,0,15, 0,1,0)의 modeling 변환? <b>A</b> z=(a,0,-a), x=(-a,0,-a)(a=1/√2), y=(0,1,0), T=I, R의 cosθ=sinθ=-1/√2 → θ=225° → <b>glRotatef(225,0,1,0)</b><br><b>Q</b> gluLookAt(0,0,15, 0,0,0, 1,0,0)? <b>A</b> z=(0,0,1), x=(0,-1,0), y=(1,0,0) → cosθ=0,sinθ=1, θ=90° → <b>glRotatef(90,0,0,1); glTranslatef(0,0,-15)</b></div>
 <h3>삼각분할 · strip (HW1-1,3)</h3>
 <p>삼각형 수=B+2h-2+2I (구멍 없는 n각형 n-2). Steiner는 경계 변 위(긴 삼각형 방지, 최소각↑). HW1-1: 12+2=14, h=2 → 14+4-2=16개, 최소각 18.43°(없으면 8.13°). strip: k정점→k-2삼각형, <b>짝수번째 삼각형은 앞 두 점 바꿔 방향 판정</b>, flat은 마지막 정점 색. U자: 정점12/삼각형10, 전부 CW. CCW=front, glPolygonMode(GL_FRONT/BACK, GL_FILL/LINE)</p>
 <h3>HW2-3 굴러가는 구</h3>
-<p>경사면 z축 +25°, 구 (4-s,.45,0), s(t)=min(8,½·1.8t²)=.9t², 회전 s/r(rad)=s/r·180/π도, glutTimerFunc(16)→s 갱신→glutPostRedisplay→재등록. gluLookAt(-2,6,11→0,0,0), gluPerspective(45,w/h,.1,100)</p>
+<p>경사면 z축 +25°, 구 (4-s,0.45,0), s(t)=min(8,½·1.8t²)=0.9t², 회전 s/r(rad)=s/r·180/π도, glutTimerFunc(16)→s 갱신→glutPostRedisplay→재등록. gluLookAt(-2,6,11→0,0,0), gluPerspective(45,w/h,0.1,100)</p>
 
 </div></body></html>

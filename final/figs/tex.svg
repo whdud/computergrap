@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-03T10:56:14.772280</dc:date>
+    <dc:date>2026-12-07T05:27:21.620075</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -35,7 +35,7 @@ L 25.535455 50.07042
 L 25.535455 31.535455 
 L 7.00049 31.535455 
 z
-" clip-path="url(#p43ac63230f)" style="fill: #cccccc; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p78bf9ed1b8)" style="fill: #cccccc; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_3">
     <path d="M 25.535455 50.07042 
@@ -43,7 +43,7 @@ L 44.07042 50.07042
 L 44.07042 31.535455 
 L 25.535455 31.535455 
 z
-" clip-path="url(#p43ac63230f)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p78bf9ed1b8)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_4">
     <path d="M 25.535455 31.535455 
@@ -51,7 +51,7 @@ L 44.07042 31.535455
 L 44.07042 13.00049 
 L 25.535455 13.00049 
 z
-" clip-path="url(#p43ac63230f)" style="fill: #cccccc; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p78bf9ed1b8)" style="fill: #cccccc; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="patch_5">
     <path d="M 7.00049 31.535455 
@@ -59,11 +59,11 @@ L 25.535455 31.535455
 L 25.535455 13.00049 
 L 7.00049 13.00049 
 z
-" clip-path="url(#p43ac63230f)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#p78bf9ed1b8)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_1">
     <defs>
-     <path id="m63c321764d" d="M 0 -3 
+     <path id="ma7cc980c3f" d="M 0 -3 
 L -0.673542 -0.927051 
 L -2.85317 -0.927051 
 L -1.089814 0.354102 
@@ -76,12 +76,12 @@ L 0.673542 -0.927051
 z
 " style="stroke: #000000; stroke-linejoin: bevel"/>
     </defs>
-    <g clip-path="url(#p43ac63230f)">
-     <use xlink:href="#m63c321764d" x="25.535455" y="31.535455" style="stroke: #000000; stroke-linejoin: bevel"/>
+    <g clip-path="url(#p78bf9ed1b8)">
+     <use xlink:href="#ma7cc980c3f" x="25.535455" y="31.535455" style="stroke: #000000; stroke-linejoin: bevel"/>
     </g>
    </g>
    <g id="text_1">
-    <!-- (.5,.5) -->
+    <!-- (0.5,0.5) -->
     <g transform="translate(26.276853 30.423357) scale(0.05 -0.05)">
      <defs>
       <path id="WenQuanYiZenHei-29" d="M 1606 -1094 
@@ -93,6 +93,28 @@ Q 1213 4313 1269 4388
 L 1600 4388 
 Q 806 3169 794 1681 
 Q 794 188 1606 -1094 
+z
+" transform="scale(0.015625)"/>
+      <path id="WenQuanYiZenHei-31" d="M 3581 2175 
+Q 3581 1288 3169 638 
+Q 2713 -63 1938 -63 
+Q 1025 -63 563 831 
+Q 256 1425 256 2188 
+Q 256 3188 700 3819 
+Q 1138 4456 1888 4456 
+Q 2863 4456 3306 3500 
+Q 3581 2925 3581 2175 
+z
+M 3019 2100 
+Q 3019 3356 2500 3806 
+L 2350 3919 
+Q 2144 4031 1888 4031 
+Q 1100 4031 888 2956 
+Q 819 2625 819 2225 
+Q 819 1013 1338 569 
+Q 1588 356 1938 356 
+Q 2675 356 2925 1294 
+Q 3019 1663 3019 2100 
 z
 " transform="scale(0.015625)"/>
       <path id="WenQuanYiZenHei-2f" d="M 1344 0 
@@ -151,41 +173,19 @@ z
 " transform="scale(0.015625)"/>
      </defs>
      <use xlink:href="#WenQuanYiZenHei-29"/>
-     <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(29.984375 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(59.96875 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-2d" transform="translate(119.9375 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(149.921875 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(179.90625 0)"/>
-     <use xlink:href="#WenQuanYiZenHei-2a" transform="translate(239.875 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-31" transform="translate(29.984375 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(89.953125 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(119.9375 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-2d" transform="translate(179.90625 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-31" transform="translate(209.890625 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-2f" transform="translate(269.859375 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-36" transform="translate(299.84375 0)"/>
+     <use xlink:href="#WenQuanYiZenHei-2a" transform="translate(359.8125 0)"/>
     </g>
    </g>
    <g id="text_2">
     <!-- (0,0) -->
     <g transform="translate(2.552098 54.518811) scale(0.05 -0.05)">
-     <defs>
-      <path id="WenQuanYiZenHei-31" d="M 3581 2175 
-Q 3581 1288 3169 638 
-Q 2713 -63 1938 -63 
-Q 1025 -63 563 831 
-Q 256 1425 256 2188 
-Q 256 3188 700 3819 
-Q 1138 4456 1888 4456 
-Q 2863 4456 3306 3500 
-Q 3581 2925 3581 2175 
-z
-M 3019 2100 
-Q 3019 3356 2500 3806 
-L 2350 3919 
-Q 2144 4031 1888 4031 
-Q 1100 4031 888 2956 
-Q 819 2625 819 2225 
-Q 819 1013 1338 569 
-Q 1588 356 1938 356 
-Q 2675 356 2925 1294 
-Q 3019 1663 3019 2100 
-z
-" transform="scale(0.015625)"/>
-     </defs>
      <use xlink:href="#WenQuanYiZenHei-29"/>
      <use xlink:href="#WenQuanYiZenHei-31" transform="translate(29.984375 0)"/>
      <use xlink:href="#WenQuanYiZenHei-2d" transform="translate(89.953125 0)"/>
@@ -412,11 +412,11 @@ L 104.317115 52.488024
 L 104.317115 10.582885 
 L 62.411976 10.582885 
 z
-" clip-path="url(#p0e1f3a09c4)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
+" clip-path="url(#pd2e760e531)" style="fill: #eeeeee; stroke: #000000; stroke-width: 0.5; stroke-linejoin: miter"/>
    </g>
    <g id="line2d_2">
-    <g clip-path="url(#p0e1f3a09c4)">
-     <use xlink:href="#m63c321764d" x="83.364545" y="31.535455" style="stroke: #000000; stroke-linejoin: bevel"/>
+    <g clip-path="url(#pd2e760e531)">
+     <use xlink:href="#ma7cc980c3f" x="83.364545" y="31.535455" style="stroke: #000000; stroke-linejoin: bevel"/>
     </g>
    </g>
    <g id="text_5">
@@ -571,10 +571,10 @@ z
   </g>
  </g>
  <defs>
-  <clipPath id="p43ac63230f">
+  <clipPath id="p78bf9ed1b8">
    <rect x="1.44" y="7.44" width="48.190909" height="48.190909"/>
   </clipPath>
-  <clipPath id="p0e1f3a09c4">
+  <clipPath id="pd2e760e531">
    <rect x="59.269091" y="7.44" width="48.190909" height="48.190909"/>
   </clipPath>
  </defs>
